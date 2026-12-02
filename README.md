@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂鲤云(LiYun)**
 >
-> [访问官网](https://eoht.net/serve/airport/liyun) · [查看套餐与优惠码](https://eoht.net/serve/airport/liyun#liyun-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/liyun#liyun-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/liyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/liyun#liyun-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/liyun#liyun-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：小鲤 ¥7/月、50GB/月；64GB/月特惠可季付 ¥21 或年付 ¥84。
 > - **使用方式**：支持 VLESS 通用订阅；另有 ¥99、100GB 的不限时总流量包，用完即止。
